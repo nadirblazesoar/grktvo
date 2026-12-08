@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+*
+!Cargo.toml
+!Cargo.lock
+!src/
+!assets/
+!examples/loadtest.rs

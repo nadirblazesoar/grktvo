@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/Mumcord/mumbot#readme
+    about: Installation, config and the webhook API.
+  - name: Mumcord client
+    url: https://github.com/Mumcord/mumcord
+    about: Problems with the Mumcord desktop client belong in its own repository.
+  - name: Security vulnerability
+    url: https://github.com/Mumcord/mumbot/security/advisories/new
+    about: Report security problems privately, never in a public issue. See SECURITY.md.
